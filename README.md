@@ -6,4 +6,4 @@ A longitudinal engineering and architecture lab exploring data, cloud, AI, secur
 
 ## Project Map
 
-[View the full project roadmap →](PROJECT_ROADMAP.md)
+[View the full project roadmap →](ROADMAP.md)
